@@ -1,4 +1,4 @@
-# Chase (chase)
+# Chase
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -66,172 +66,178 @@
 
 JPMorgan Chase Bank, N.A. is a leading US financial institution providing consumer and commercial banking, credit cards, mortgages, and merchant services. The Chase Developer Portal exposes APIs for FDX-aligned account aggregation, customer consent, rewards balances, and the Loyalty Pay with Points platform that lets enrolled merchants and partners enable customers to redeem Ultimate Rewards points at checkout.
 
-**APIs.json:** [https://raw.githubusercontent.com/api-evangelist/chase/refs/heads/main/apis.yml](https://raw.githubusercontent.com/api-evangelist/chase/refs/heads/main/apis.yml)
+**Areas:** Account Aggregation · Banking · Consent · Credit Cards · FDX · Financial Services · Loyalty · Open Banking · Pay with Points · Rewards · Consumer Banking
 
-## Scope
+## Chase on APIs.io
 
-- **Type:** Index
-- **Position:** Consumer
-- **Access:** 3rd-Party
+Everything profiled for Chase is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/chase/](https://apis.io/providers/chase/)** — or go straight to one of the APIs or properties below.
 
-## Tags
+### APIs (11)
 
-- Account Aggregation
-- Banking
-- Consent
-- Credit Cards
-- FDX
-- Financial Services
-- Loyalty
-- Open Banking
-- Pay with Points
-- Rewards
+- [Chase Rewards Balance API](https://apis.io/apis/chase/rewards-balance-api/) — API that allows merchant and partner systems to retrieve a Chase cardholder's current rewards points balance for use in loyalty experiences and Pay with…
+- [Chase Accounts API](https://apis.io/apis/chase/chase-accounts-api/) — The Accounts API from Chase — 2 operation(s) for accounts.
+- [Chase Consents API](https://apis.io/apis/chase/chase-consents-api/) — The Consents API from Chase — 2 operation(s) for consents.
+- [Chase Customers API](https://apis.io/apis/chase/chase-customers-api/) — The Customers API from Chase — 1 operation(s) for customers.
+- [Chase Enrollments API](https://apis.io/apis/chase/chase-enrollments-api/) — The Enrollments API from Chase — 2 operation(s) for enrollments.
+- [Chase Merchants API](https://apis.io/apis/chase/chase-merchants-api/) — The Merchants API from Chase — 2 operation(s) for merchants.
+- [Chase Orders API](https://apis.io/apis/chase/chase-orders-api/) — The Orders API from Chase — 4 operation(s) for orders.
+- [Chase Refunds API](https://apis.io/apis/chase/chase-refunds-api/) — The Refunds API from Chase — 1 operation(s) for refunds.
+- [Chase Statements API](https://apis.io/apis/chase/chase-statements-api/) — The Statements API from Chase — 1 operation(s) for statements.
+- [Chase Tax Forms API](https://apis.io/apis/chase/chase-tax-forms-api/) — The Tax Forms API from Chase — 1 operation(s) for tax forms.
+- [Chase Transactions API](https://apis.io/apis/chase/chase-transactions-api/) — The Transactions API from Chase — 1 operation(s) for transactions.
 
-## Timestamps
+### Published properties
 
-- **Created:** 2025-02-21
-- **Modified:** 2026-05-19
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
-## APIs
+#### Agentic access (1)
 
-### Chase Account and Customer Information API
+Which operations an agent can call, which act, and which need a human in the loop.
 
-FDX-aligned API that allows authorized data recipients to securely retrieve account and customer information for Chase customers. Supports account profiles, balances, transactions, statements, and customer details using OAuth 2.0 with FDX consent flows.
+- [Chase Agentic Access](https://apis.io/agentic-access/chase/chase-agentic-access/)
 
-- **Human URL:** [https://developer.chase.com/products/aggregation-fdx/](https://developer.chase.com/products/aggregation-fdx/)
-- **Base URL:** `https://api.chase.com/aggregation/fdx`
+#### JSON Schema (2)
 
-#### Tags
+The data models the API reads and writes.
 
-- Account Aggregation
-- FDX
-- Open Banking
+- [Chase FDX Account](https://apis.io/schemas/chase/chase-account/)
+- [Chase Rewards Balance](https://apis.io/schemas/chase/chase-rewards-balance/)
 
-#### Properties
+#### JSON Structure (1)
 
-- [Documentation](https://developer.chase.com/products/aggregation-fdx/guides/using-the-account-and-customer-information-api/)
-- [OpenAPI](openapi/chase-account-and-customer-information-api-openapi.yml) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
-- [Postman Collection](collections/chase-account-and-customer-information-api.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/chase-account-and-customer-information-api.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
+Data models expressed in JSON Structure.
 
-### Chase Account Aggregation User Consent API
+- [Chase Structure](https://apis.io/json-structure/chase/chase-structure/)
 
-Consent management API used to obtain, store, and revoke customer consent for sharing account information with authorized third-party data recipients. Implements the FDX consent model.
+#### JSON-LD (1)
 
-- **Human URL:** [https://developer.chase.com/products/aggregation-consent/](https://developer.chase.com/products/aggregation-consent/)
-- **Base URL:** `https://api.chase.com/aggregation/consent`
+Linked-data contexts for the provider's vocabulary.
 
-#### Tags
+- [Chase Context](https://apis.io/jsonld/chase/chase-context/)
 
-- Consent
-- FDX
-- Open Banking
+#### Vocabulary (1)
 
-#### Properties
+The provider's domain terms, defined.
 
-- [Documentation](https://developer.chase.com/products/aggregation-consent/)
-- [OpenAPI](openapi/chase-account-aggregation-user-consent-api-openapi.yml) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
-- [Postman Collection](collections/chase-account-aggregation-user-consent-api.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/chase-account-aggregation-user-consent-api.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
+- [Chase Domain Vocabulary](https://apis.io/vocabularies/chase/chase-vocabulary/)
 
-### Chase Rewards Balance API
+#### Collections (16)
 
-API that allows merchant and partner systems to retrieve a Chase cardholder's current rewards points balance for use in loyalty experiences and Pay with Points checkouts.
+Postman and Open Collection request collections.
 
-- **Human URL:** [https://developer.chase.com/products/rewards-balance-api/](https://developer.chase.com/products/rewards-balance-api/)
-- **Base URL:** `https://api.chase.com/loyalty/rewards-balance`
+- [Chase Account Aggregation User Consent API](https://apis.io/collections/chase/open-chase-account-aggregation-user-consent-api/)
+- [Chase Account and Customer Information API](https://apis.io/collections/chase/open-chase-account-and-customer-information-api/)
+- [Chase Account Aggregation User Consent Accounts API](https://apis.io/collections/chase/open-chase-accounts-api/)
+- [Chase Account Aggregation User Consent Accounts Consents API](https://apis.io/collections/chase/open-chase-consents-api/)
+- [Chase Account Aggregation User Consent Accounts Customers API](https://apis.io/collections/chase/open-chase-customers-api/)
+- [Chase Account Aggregation User Consent Accounts Enrollments API](https://apis.io/collections/chase/open-chase-enrollments-api/)
+- [Chase Loyalty Pay with Points Enrollment Service API](https://apis.io/collections/chase/open-chase-loyalty-pay-with-points-enrollment-service-api/)
+- [Chase Loyalty Pay with Points Order Service API](https://apis.io/collections/chase/open-chase-loyalty-pay-with-points-order-service-api/)
+- [Chase Loyalty PCI Merchant Relationship Manager API](https://apis.io/collections/chase/open-chase-loyalty-pci-merchant-relationship-manager-api/)
+- [Chase Account Aggregation User Consent Accounts Merchants API](https://apis.io/collections/chase/open-chase-merchants-api/)
+- [Chase Account Aggregation User Consent Accounts Orders API](https://apis.io/collections/chase/open-chase-orders-api/)
+- [Chase Account Aggregation User Consent Accounts Refunds API](https://apis.io/collections/chase/open-chase-refunds-api/)
+- [Chase Account Aggregation User Consent Accounts Rewards Balance API](https://apis.io/collections/chase/open-chase-rewards-balance-api/)
+- [Chase Account Aggregation User Consent Accounts Statements API](https://apis.io/collections/chase/open-chase-statements-api/)
+- [Chase Account Aggregation User Consent Accounts Tax Forms API](https://apis.io/collections/chase/open-chase-tax-forms-api/)
+- [Chase Account Aggregation User Consent Accounts Transactions API](https://apis.io/collections/chase/open-chase-transactions-api/)
 
-#### Tags
+#### Governance rules (1)
 
-- Loyalty
-- Rewards
+Spectral rulesets for the provider's contracts.
 
-#### Properties
+- [Chase — jsonschema rules](https://apis.io/rules/chase/chase-jsonschema-spectral-rules/)
 
-- [Documentation](https://developer.chase.com/products/rewards-balance-api/specification)
-- [OpenAPI](openapi/chase-rewards-balance-api-openapi.yml) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
-- [Postman Collection](collections/chase-rewards-balance-api.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/chase-rewards-balance-api.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
+#### Security (2)
 
-### Chase Loyalty Pay with Points Order Service API
+Authentication, trust centre, and vulnerability disclosure.
 
-API that lets merchants accept Chase Ultimate Rewards points as payment at checkout. Supports order creation, redemption, capture, refund, and reversal flows for the Pay with Points program.
+- [Chase Authentication](https://apis.io/security/chase/chase-authentication/)
+- [Chase Domain Security](https://apis.io/security/chase/chase-domain-security/)
 
-- **Human URL:** [https://developer.chase.com/products/loyalty-pay-with-points-order-service/](https://developer.chase.com/products/loyalty-pay-with-points-order-service/)
-- **Base URL:** `https://api.chase.com/loyalty/pay-with-points/orders`
+#### OAuth scopes (1)
 
-#### Tags
+The permissions the API asks for.
 
-- Loyalty
-- Payments
-- Rewards
+- [Chase Scopes](https://apis.io/scopes/chase/chase-scopes/)
 
-#### Properties
+#### Plans and pricing (1)
 
-- [Documentation](https://developer.chase.com/products/loyalty-pay-with-points-order-service/)
-- [OpenAPI](openapi/chase-loyalty-pay-with-points-order-service-api-openapi.yml) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
-- [Postman Collection](collections/chase-loyalty-pay-with-points-order-service-api.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/chase-loyalty-pay-with-points-order-service-api.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
+Published plans, tiers and prices.
 
-### Chase Loyalty Pay with Points Enrollment Service API
+- [Chase Plans Pricing](https://apis.io/plans/chase/chase-plans-pricing/)
 
-API that allows merchants and partners to enroll customer payment cards in the Chase Pay with Points program so points can be redeemed against future purchases.
+#### Rate limits (1)
 
-- **Human URL:** [https://developer.chase.com/products/loyalty-pay-with-points-enrollment-service/](https://developer.chase.com/products/loyalty-pay-with-points-enrollment-service/)
-- **Base URL:** `https://api.chase.com/loyalty/pay-with-points/enrollment`
+Published request limits.
 
-#### Tags
+- [Chase Rate Limits](https://apis.io/rate-limits/chase/chase-rate-limits/)
 
-- Loyalty
-- Payments
-- Rewards
+#### FinOps (1)
 
-#### Properties
+What the API costs to run, by operation.
 
-- [Documentation](https://developer.chase.com/products/loyalty-pay-with-points-enrollment-service/)
-- [OpenAPI](openapi/chase-loyalty-pay-with-points-enrollment-service-api-openapi.yml) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
-- [Postman Collection](collections/chase-loyalty-pay-with-points-enrollment-service-api.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/chase-loyalty-pay-with-points-enrollment-service-api.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
+- [Chase Finops](https://apis.io/finops/chase/chase-finops/)
 
-### Chase Loyalty PCI Merchant Relationship Manager API
+## Where to find this API
 
-API for managing PCI-compliant merchant relationships for the Chase loyalty platform, supporting onboarding, profile updates, and configuration of merchant integrations.
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
-- **Human URL:** [https://developer.chase.com/products/loyalty-pci-merchant-relation-manager/](https://developer.chase.com/products/loyalty-pci-merchant-relation-manager/)
-- **Base URL:** `https://api.chase.com/loyalty/merchant-relationship-manager`
-
-#### Tags
-
-- Loyalty
-- Merchants
-- PCI
-
-#### Properties
-
-- [Documentation](https://developer.chase.com/products/loyalty-pci-merchant-relation-manager/)
-- [OpenAPI](openapi/chase-loyalty-pci-merchant-relationship-manager-api-openapi.yml) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
-- [Postman Collection](collections/chase-loyalty-pci-merchant-relationship-manager-api.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/chase-loyalty-pci-merchant-relationship-manager-api.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-
-## Common Properties
-
-- [GitHub Organization](https://github.com/jpmorganchase)
-- [LinkedIn](https://www.linkedin.com/company/chase)
 - [Website](https://www.chase.com/)
-- [Developer Portal](https://developer.chase.com/)
-- [Portal](https://developer.chase.com/)
-- [Demo](https://apidemo.chase.com/)
-- [F A Q](https://developer.chase.com/support/faqs)
-- [Glossary](https://developer.chase.com/support/glossary/)
 - [Support](https://developer.chase.com/support)
-- [Terms of Service](https://developer.chase.com/terms)
-- [Privacy Policy](https://www.chase.com/digital/resources/privacy-security)
-- [JSON-LD](json-ld/chase-context.jsonld) — [JSON-LD](https://www.w3.org/TR/json-ld11/)
-- [JSON Schema](json-schema/chase-account-schema.json) — [JSON Schema](https://json-schema.org/specification)
-- [JSON Schema](json-schema/chase-rewards-balance-schema.json) — [JSON Schema](https://json-schema.org/specification)
-- [Spectral Rules](spectral/chase-spectral.yml) — [Spectral](https://docs.stoplight.io/docs/spectral)
+- [Terms of service](https://developer.chase.com/terms)
+- [Privacy policy](https://www.chase.com/digital/resources/privacy-security)
+- [GitHub](https://github.com/jpmorganchase)
 
-## Maintainers
+## API Evangelist rating
 
-**FN:** Kin Lane
-**Email:** kin@apievangelist.com
+**Kin Score 33.4** — thin · rubric 0.24.0 · scored 2026-10-17
+
+| Facet | Score |
+|---|---|
+| Discoverability | 71.4 |
+| Contract quality | 45.6 |
+| Contract governance | 9.8 |
+| Operational transparency | 7.9 |
+| Developer ergonomics | 31.0 |
+| Access clarity | 26.3 |
+
+**Agent readiness 24.7** — agent-aware
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | derived (partial credit) |
+| Reversibility Documented | documented (partial credit) |
+| MCP Server | — |
+| Auth Clarity | negotiable (partial credit) |
+| Idempotency | — |
+| Error Semantics | — |
+| OpenAPI Examples | — |
+| Rate Limit Signal | derived (partial credit) |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | documented (partial credit) |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+
+**Regulatory alignment 33.1** — Banking & Open Finance
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/chase/](https://apis.io/providers/chase/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Chase: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/chase/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
