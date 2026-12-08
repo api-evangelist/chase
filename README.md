@@ -142,11 +142,28 @@ Postman and Open Collection request collections.
 - [Chase Account Aggregation User Consent Accounts Tax Forms API](https://apis.io/collections/chase/open-chase-tax-forms-api/)
 - [Chase Account Aggregation User Consent Accounts Transactions API](https://apis.io/collections/chase/open-chase-transactions-api/)
 
-#### Governance rules (1)
+#### Overlays (11)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [Chase Accounts Api Phrasing Overlay](https://apis.io/overlays/chase/chase-accounts-api-phrasing-overlay/)
+- [Chase Consents Api Phrasing Overlay](https://apis.io/overlays/chase/chase-consents-api-phrasing-overlay/)
+- [Chase Customers Api Phrasing Overlay](https://apis.io/overlays/chase/chase-customers-api-phrasing-overlay/)
+- [Chase Enrollments Api Phrasing Overlay](https://apis.io/overlays/chase/chase-enrollments-api-phrasing-overlay/)
+- [Chase Merchants Api Phrasing Overlay](https://apis.io/overlays/chase/chase-merchants-api-phrasing-overlay/)
+- [Chase Orders Api Phrasing Overlay](https://apis.io/overlays/chase/chase-orders-api-phrasing-overlay/)
+- [Chase Refunds Api Phrasing Overlay](https://apis.io/overlays/chase/chase-refunds-api-phrasing-overlay/)
+- [Chase Rewards Balance Api Phrasing Overlay](https://apis.io/overlays/chase/chase-rewards-balance-api-phrasing-overlay/)
+- [Chase Statements Api Phrasing Overlay](https://apis.io/overlays/chase/chase-statements-api-phrasing-overlay/)
+- [Chase Tax Forms Api Phrasing Overlay](https://apis.io/overlays/chase/chase-tax-forms-api-phrasing-overlay/)
+- [Chase Transactions Api Phrasing Overlay](https://apis.io/overlays/chase/chase-transactions-api-phrasing-overlay/)
+
+#### Governance rules (2)
 
 Spectral rulesets for the provider's contracts.
 
 - [Chase — jsonschema rules](https://apis.io/rules/chase/chase-jsonschema-spectral-rules/)
+- [Chase API Rules](https://apis.io/rules/chase/chase-rules/)
 
 #### Security (2)
 
@@ -184,25 +201,28 @@ What the API costs to run, by operation.
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
 - [Website](https://www.chase.com/)
+- [Getting started](https://www.chase.com/business/payments/get-started)
+- [Pricing](https://www.chase.com/business/education/pricing-calculator)
 - [Support](https://developer.chase.com/support)
+- [Security](https://www.chase.com/digital/resources/privacy-security/security/report-fraud)
 - [Terms of service](https://developer.chase.com/terms)
 - [Privacy policy](https://www.chase.com/digital/resources/privacy-security)
 - [GitHub](https://github.com/jpmorganchase)
 
 ## API Evangelist rating
 
-**Kin Score 33.4** — thin · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 36.4** — thin · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 71.4 |
-| Contract quality | 45.6 |
+| Contract quality | 51.7 |
 | Contract governance | 9.8 |
-| Operational transparency | 7.9 |
+| Operational transparency | 9.5 |
 | Developer ergonomics | 31.0 |
-| Access clarity | 26.3 |
+| Access clarity | 36.2 |
 
-**Agent readiness 24.7** — agent-aware
+**Agent readiness 25.7** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -225,8 +245,15 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 33.1** — Banking & Open Finance
+**Regulatory alignment 28.3** — Banking & Open Finance
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/chase/](https://apis.io/providers/chase/).
 
